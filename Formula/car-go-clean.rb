@@ -5,25 +5,25 @@ class CarGoClean < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/dcchuck/car-go-clean/releases/download/v0.4.5/car-go-clean-aarch64-apple-darwin.tar.xz"
-      sha256 "2bc528d8cb34845b3ca95cb2c222bd5f4b49f34ffeb7e2145a1e32d5c34a9d6f"
+      url "https://github.com/dcchuck/car-go-clean/releases/download/v0.5.0/car-go-clean-aarch64-apple-darwin.tar.xz"
+      sha256 "6eb674dd394a6092f0937ee6685e28e65a6a8886f3b4bf38b1bbff7f6eb20839"
     end
 
     on_intel do
-      url "https://github.com/dcchuck/car-go-clean/releases/download/v0.4.5/car-go-clean-x86_64-apple-darwin.tar.xz"
-      sha256 "ad4660c353c089885cbb778b8d6ba61701796a7e8fd36906fda008263ea5b341"
+      url "https://github.com/dcchuck/car-go-clean/releases/download/v0.5.0/car-go-clean-x86_64-apple-darwin.tar.xz"
+      sha256 "5b5c48074fdc0e9c331bbc171dee24065b384bc00b6b71a50c47a2901cdf9855"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/dcchuck/car-go-clean/releases/download/v0.4.5/car-go-clean-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "3c62d5ba5f7af9e2f1d86d49cc4a884ed64cd9c19adaf33625b2c52070bf1d04"
+      url "https://github.com/dcchuck/car-go-clean/releases/download/v0.5.0/car-go-clean-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "2e3ff4f47abaaae6ecac4a3055cde375aebfa3524bad55a9a0672ba4c55ef09c"
     end
 
     on_intel do
-      url "https://github.com/dcchuck/car-go-clean/releases/download/v0.4.5/car-go-clean-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "87d59c8829321843c2130579f6d3beaa1fabbca2364b774fea72020954b438fb"
+      url "https://github.com/dcchuck/car-go-clean/releases/download/v0.5.0/car-go-clean-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "b30a63d0bc4a438f7747c3ff42648c92aa087deaea2f57ee59aadd6648f04fb7"
     end
   end
 
